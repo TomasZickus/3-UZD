@@ -577,5 +577,7 @@ int main() {
 
     cout << std::string(plotis, '-') << "\n";
 
+    system("pause");
+
     return 0;
 }
