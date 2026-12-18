@@ -1,4 +1,4 @@
-# Programos v0.1 - v2.0 versijų release'ų aprašymas
+# Programos v0.1 - v3.0 versijų release'ų aprašymas
 
 ## v0.1 – Duomenų nuskaitymas iš failo
 
@@ -55,6 +55,14 @@
 - Unit Testų realizacija – naudojant Google Test (GTest) karkasą sukuriami atskiri `studentas` klasės testai, tikrinantys konstruktorių veikimą, duomenų inicializavimą ir galutinių rezultatų skaičiavimą.
 - Testų integravimas – Google Test biblioteka automatiškai prijungiama prie projekto naudojant CMake `FetchContent` funkcionalumą. Testai kompiliuojami ir vykdomi atskirai nuo pagrindinės programos.
 - Testavimo rezultatai – sėkmingai įvykdomi visi keturi realizuoti Unit Testai (4/4).
+
+## v3.0 – Programos diegimo paketo (Setup.exe) sukūrimas
+
+- Diegimo paketo kūrimas – naudojant „Inno Setup“ sukuriamas `Setup.exe` diegimo failas, leidžiantis įdiegti programą į naudotojo kompiuterį.
+- Automatinis įdiegimas – programa įdiegiama į `C:\Program Files\VU\Tomas-Zickus` katalogą.
+- Nuorodų sukūrimas – diegimo metu sukuriamos programos paleidimo nuorodos darbalaukyje ir „Start“ meniu („VU → Tomas-Zickus“).
+- Programos pašalinimas – įdiegta programa gali būti pašalinama naudojant standartinę „Windows“ programų pašalinimo funkciją.
+- Diegimo instrukcija – parengiama programos įdiegimo, naudojimo ir pašalinimo instrukcija README.md faile.
 
 # Programos įdiegimas, kompiliavimas ir pašalinimas
 
