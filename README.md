@@ -56,9 +56,22 @@
 - Testų integravimas – Google Test biblioteka automatiškai prijungiama prie projekto naudojant CMake `FetchContent` funkcionalumą. Testai kompiliuojami ir vykdomi atskirai nuo pagrindinės programos.
 - Testavimo rezultatai – sėkmingai įvykdomi visi keturi realizuoti Unit Testai (4/4).
 
-# Programos įdiegimas ir kompiliavimas
+# Programos įdiegimas, kompiliavimas ir pašalinimas
 
-Programai sukompiliuoti reikalingi:
+## Programos įdiegimas
+
+Programą galima įdiegti naudojant paruoštą diegimo failą `Setup.exe`.
+
+1. Atsisiųskite `Setup.exe` failą iš GitHub repozitorijos „Releases“ skilties (v3.0 versijos).
+2. Paleiskite atsisiųstą diegimo failą.
+3. Vadovaudamiesi diegimo vedlio instrukcijomis, įdiekite programą.
+4. Programa įdiegiama į `C:\Program Files\VU\Tomas-Zickus` aplanką.
+5. Įdiegus programą, jos paleidimo nuoroda sukuriama „Start“ meniu, aplanke „VU → Tomas-Zickus“. Taip pat galima pasirinkti papildomai sukurti nuorodą darbalaukyje.
+
+## Programos kompiliavimas
+
+Norint programą sukompiliuoti savarankiškai, reikalingi:
+
 - C++17 standartą palaikantis C++ kompiliatorius (GCC, Clang arba MSVC).
 - CMake (ne žemesnė nei 3.15 versija).
 - Atitinkamai pasirinktai kompiliavimo aplinkai reikalingas build įrankis (pvz., MinGW Make).
@@ -68,20 +81,25 @@ Programai sukompiliuoti reikalingi:
 3. Sukurkite kompiliavimo aplanką ir paruoškite projektą:
 
 ```bash
-
 cmake -S . -B build
-
 ```
 
 4. Sukompiliuokite programą:
 
 ```bash
-
 cmake --build build
-
 ```
 
 5. Paleiskite sukurtą vykdomąjį failą (Windows aplinkoje – `build/programa.exe`).
+
+## Programos pašalinimas
+
+Programą galima pašalinti naudojant standartinę „Windows“ programų pašalinimo funkciją:
+
+1. Atidarykite „Windows“ nustatymus.
+2. Pasirinkite „Programos → Įdiegtos programos“.
+3. Sąraše raskite „Studentu programa“.
+4. Pasirinkite pašalinimo veiksmą ir patvirtinkite jį.
 
 # Programos naudojimosi instrukcija
 
